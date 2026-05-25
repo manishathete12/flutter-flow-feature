@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/build" />
+      <excludeFolder url="file://$MODULE_DIR$/dependencies/ff_commons/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/dependencies/ff_commons/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/dependencies/ff_commons/build" />
+      <excludeFolder url="file://$MODULE_DIR$/dependencies/ff_theme/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/dependencies/ff_theme/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/dependencies/ff_theme/build" />
+      <excludeFolder url="file://$MODULE_DIR$/dependencies/task_manager_sq7fpo/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/dependencies/task_manager_sq7fpo/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/dependencies/task_manager_sq7fpo/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="Dart SDK" level="project" />
+    <orderEntry type="library" name="Dart Packages" level="project" />
+    <orderEntry type="library" name="Flutter Plugins" level="project" />
+  </component>
+</module>
